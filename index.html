@@ -1,51 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  
-  <title>Newsletter sign-up form with success message</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="assets/styles/mobile.css">
+    <link rel="stylesheet" href="assets/styles/desktop.css">
 
-  <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
-</head>
-<body>
+    <title>Newsletter sign-up form with success message</title>
 
-  <!-- Sign-up form start -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Sign-up form start -->
+    <div class="image-mobile">
 
-  Stay updated!
+    </div>
 
-  Join 60,000+ product managers receiving monthly updates on:
+    <div class="image-desktop">
+      <img src="assets/images/illustration-sign-up-desktop.svg" alt="image-desktop" class="desktop">
+    </div>
 
-  Product discovery and building what matters
-  Measuring to ensure updates are a success
-  And much more!
+    <div class="card-text">
+      <h1>Stay updated!</h1>
 
-  Email address
-  email@company.com
+      <div class="description">
+        Join 60,000+ product managers receiving monthly updates on:
+      </div>
 
-  Subscribe to monthly newsletter
+      <ul>
+        <li>
+          <img src="assets/images/icon-list.svg" alt="icon-list" />Product
+          discovery and building what matters
+        </li>
+        <li>
+          <img src="assets/images/icon-list.svg" alt="icon-list" />
+          Measuring to ensure updates are a success
+        </li>
+        <li>
+          <img src="assets/images/icon-list.svg" alt="icon-list" />
+          And much more!
+        </li>
+      </ul>
+    </div>
 
-  <!-- Sign-up form end -->
+    <form action="" id="form" novalidate>
+      <div class="email-container">
+        <label for="email">Email address</label> <br />
+        <input type="email" id="email" name="email" value="email@company.com" />
+        <span aria-live="polite" id="email-error"></span>
+      </div>
 
-  <!-- Success message start -->
+      <div class="button">
+        <input type="submit" value="Subscribe to monthly newsletter" />
+      </div>
+    </form>
 
-  Thanks for subscribing!
+    <!-- Sign-up form end -->
 
-  A confirmation email has been sent to ash@loremcompany.com. 
-  Please open it and click the button inside to confirm your subscription.
+    <!-- Success message start -->
 
-  Dismiss message
+    <div class="success-message">
+      <div class="image-success">
+        <img src="assets/images/icon-success.svg" alt="" />
+      </div>
 
-  <!-- Success message end -->
-  
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="https://github.com/minLeya">Leya</a>.
-  </div>
-</body>
+      <h1>Thanks for subscribing!</h1>
+
+      <div class="success-description">
+        A confirmation email has been sent to ash@loremcompany.com.
+        <!-- need to change email depend on entered info -->
+        Please open it and click the button inside to confirm your subscription.
+      </div>
+
+      <button>Dismiss message</button>
+    </div>
+
+    <!-- Success message end -->
+
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by <a href="https://github.com/minLeya">Leya</a>.
+    </div>
+  </body>
 </html>

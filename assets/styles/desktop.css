@@ -1,0 +1,10 @@
+@media (min-width: 1440px) {
+  .image-mobile {
+    display: none;
+  }
+  .image-desktop {
+    display: block;
+    background-image: url("../images/illustration-sign-up-desktop.svg");
+    background-size: cover;
+  }
+}
