@@ -28,68 +28,70 @@
   </head>
   <body>
     <!-- Sign-up form start -->
-    <div class="image-mobile">
-      <img
-        src="assets/images/illustration-sign-up-mobile.svg"
-        alt="image-mobile"
-        class="mobile"
-      />
-    </div>
-
-    <div class="image-desktop">
-      <img
-        src="assets/images/illustration-sign-up-desktop.svg"
-        alt="image-desktop"
-        class="desktop"
-      />
-    </div>
-
-    <div class="card-text">
-      <h1>Stay updated!</h1>
-
-      <div class="description">
-        Join 60,000+ product managers receiving monthly updates on:
+    <div class="card">
+      <div class="image-mobile">
+        <img
+          src="assets/images/illustration-sign-up-mobile.svg"
+          alt="image-mobile"
+          class="mobile"
+        />
       </div>
 
-      <ul class="list">
-        <li class="li-text">
-          <img src="assets/images/icon-list.svg" alt="icon-list" />Product
-          discovery and building what matters
-        </li>
-        <li class="li-text">
-          <img src="assets/images/icon-list.svg" alt="icon-list" />
-          Measuring to ensure updates are a success
-        </li>
-        <li class="li-text">
-          <img src="assets/images/icon-list.svg" alt="icon-list" />
-          And much more!
-        </li>
-      </ul>
+      <div class="image-desktop">
+        <img
+          src="assets/images/illustration-sign-up-desktop.svg"
+          alt="image-desktop"
+          class="desktop"
+        />
+      </div>
 
-      <form id="form" novalidate>
-        <div class="email-container">
-          <label for="email" class="label"
-            >Email address
-            <span id="email-error" class="error-message"></span>
-          </label>
-          <input
-            type="email"
-            id="email"
-            name="email"
-            placeholder="email@company.com"
-            required
-          />
-          <span aria-live="polite" id="email-error"></span>
+      <div class="card-text">
+        <h1>Stay updated!</h1>
+
+        <div class="description">
+          Join 60,000+ product managers receiving monthly updates on:
         </div>
 
-        <div class="button">
-          <input
-            type="submit"
-            value="Subscribe to monthly newsletter"
-            class="button-submit"
-          />
-        </div>
-      </form>
+        <ul class="list">
+          <li class="li-text">
+            <img src="assets/images/icon-list.svg" alt="icon-list" />Product
+            discovery and building what matters
+          </li>
+          <li class="li-text">
+            <img src="assets/images/icon-list.svg" alt="icon-list" />
+            Measuring to ensure updates are a success
+          </li>
+          <li class="li-text">
+            <img src="assets/images/icon-list.svg" alt="icon-list" />
+            And much more!
+          </li>
+        </ul>
+
+        <form id="form" novalidate>
+          <div class="email-container">
+            <label for="email" class="label"
+              >Email address
+              <span id="email-error" class="error-message"></span>
+            </label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="email@company.com"
+              required
+            />
+            <span aria-live="polite" id="email-error"></span>
+          </div>
+
+          <div class="button">
+            <input
+              type="submit"
+              value="Subscribe to monthly newsletter"
+              class="button-submit"
+            />
+          </div>
+        </form>
+      </div>
     </div>
 
     <!-- Sign-up form end -->
