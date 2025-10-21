@@ -2,6 +2,7 @@
   .image-mobile {
     display: none;
   }
+
   .image-desktop {
     display: block;
     background-image: url("../images/illustration-sign-up-desktop.svg");

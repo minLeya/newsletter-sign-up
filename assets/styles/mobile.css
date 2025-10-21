@@ -1,10 +1,132 @@
-.image-mobile {
-    display: block;
-    background-image: url("../images/illustration-sign-up-mobile.svg");
-    background-size: cover;
-    height: 200px;
-    width: 100%;
+@font-face {
+  font-family: "Roboto Regular";
+  src: url("../fonts/Roboto-Regular.ttf") format("truetype");
 }
-.image-desktop {
-    display: none;
+
+@font-face {
+  font-family: "Roboto Bold";
+  src: url("../fonts/Roboto-Bold.ttf") format("truetype");
+}
+
+body {
+  font-family: "Roboto Regular";
+  margin: 0;
+  color: hsl(234, 29%, 20%);
+  box-sizing: border-box;
+}
+
+.image-mobile {
+  display: block;
+}
+
+.image-desktop,
+.success-message {
+  display: none;
+}
+
+.mobile {
+  /*     height: 300px; */
+  width: 100%;
+}
+
+h1 {
+  margin-top: 25px;
+  font-weight: bold;
+  font-size: 32px;
+}
+
+.card-text {
+  margin: 20px;
+  font-size: 15px;
+}
+
+.list {
+  padding: 0;
+  margin-top: 20px;
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.li-text {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: start;
+  gap: 15px;
+}
+
+.email-container {
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-size: 10px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+#email {
+  width: 100%;
+  border-radius: 5px;
+  border: 1px solid hsl(0, 0%, 80%);
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+#email::placeholder {
+  color: hsl(0, 0%, 58%);
+}
+
+.error {
+  border-color: hsl(4, 100%, 67%);
+  background-color: hsl(0, 100%, 95%);
+}
+
+.error-message {
+  color: hsl(4, 100%, 67%);
+  font-size: 10px;
+  margin-left: 10px;
+}
+
+.button {
+  padding-top: 20px;
+}
+
+.button-submit,
+.dismiss {
+  justify-content: center;
+  width: 100%;
+  padding: 15px;
+  border-radius: 5px;
+  border: 1px solid hsl(234, 29%, 20%);
+  background-color: hsl(234, 29%, 20%);
+  color: hsl(0, 0%, 100%);
+  font-weight: 600;
+}
+
+/* success message */
+
+.success-message {
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.success-description {
+  line-height: 1.5;
+  font-size: 14px;
+  margin-top: 70px;
+}
+
+#user-email {
+  font-weight: 800;
 }
