@@ -31,34 +31,34 @@ Users should be able to:
 
 ### Screenshot
 
-Mobile version
+Mobile version  
 ![Mobile version](assets/screens/image-5.png)
 
-Mobile version error state
+Mobile version error state  
 ![Mobile version error state](assets/screens/image-6.png)
 
-Mobile version success tab
+Mobile version success tab  
 ![Mobile version success tab](assets/screens/image-7.png)
 
-Desktop version
+Desktop version  
 ![Desktop version](assets/screens/image.png)
 
-Desktop version active state
+Desktop version active state  
 ![Desktop version active state](assets/screens/image-1.png)
 
-Desktop version error state
+Desktop version error state  
 ![Desktop version error state](assets/screens/image-2.png)
 
-Desktop version success tab
+Desktop version success tab  
 ![Desktop version success tab](assets/screens/image-3.png)
 
-Desktop version success tab active state
+Desktop version success tab active state  
 ![Desktop version success tab active state](assets/screens/image-4.png)
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Add solution URL here](https://www.frontendmentor.io/solutions/sign-up-form-using-javascript-f_Vx6mK7zD)
+- Live Site URL: [newsletter sign up component](minleya.github.io/newsletter-sign-up/)
 
 ## My process
 
