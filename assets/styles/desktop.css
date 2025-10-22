@@ -1,6 +1,82 @@
 @media (min-width: 1440px) {
+  body {
+    height: 100vh;
+    background-color: hsl(235, 18%, 26%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
   .image-mobile {
     display: none;
   }
 
+  .image-desktop {
+    display: block;
+  }
+
+  .card {
+    width: 850px;
+    height: 600px;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    background-color: hsl(0, 0%, 100%);
+    padding: 20px;
+    border-radius: 30px;
+
+    /* for the vertical center position */
+    margin-top: auto;
+    margin-bottom: auto;
+  }
+
+  .card-text {
+    width: 80%;
+  }
+
+  .h1-card {
+    font-size: 55px;
+  }
+
+  .h1-success {
+    font-size: 40px;
+    line-height: 1;
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+
+  .button-submit:hover, .dismiss:hover {
+    border-color: hsl(4, 100%, 67%);
+    background: linear-gradient(
+      90deg,
+      hsl(4, 100%, 67%),
+      hsl(20, 100%, 60%)
+    );
+  }
+
+  .success-message {
+    height: 380px;
+    width: 380px;
+    background-color: white;
+    border-radius: 30px;
+
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: auto;
+    margin-top: auto;
+
+    padding: 40px;
+  }
+
+  .image-success, .image-success-container {
+    height: 45px;
+    margin: 0;
+  }
+
+  .success-description {
+    margin: 0px;
+  }
 }

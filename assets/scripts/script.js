@@ -2,7 +2,7 @@ const form = document.getElementById("form");
 const emailInput = document.getElementById("email");
 const emailError = document.getElementById("email-error");
 const successMessage = document.querySelector(".success-message");
-const cardText = document.querySelector(".card-text");
+const card = document.querySelector(".card");
 const mobileImage = document.querySelector(".image-mobile");
 const desktopImage = document.querySelector(".image-desktop");
 const userEmailSpan = document.getElementById("user-email");
@@ -24,11 +24,12 @@ form.addEventListener("submit", function(e) {
         userEmailSpan.textContent = emailValue;
 
         // Скрываем форму и картинки
-        cardText.style.display = "none";
+        card.style.display = "none";
         mobileImage.style.display = "none";
         desktopImage.style.display = "none";
 
         // Показываем сообщение об успехе
         successMessage.style.display = "flex";
+
     }
 });

@@ -20,9 +20,10 @@
       .attribution {
         font-size: 11px;
         text-align: center;
+        color: white;
       }
       .attribution a {
-        color: hsl(228, 45%, 44%);
+        color: hsl(4, 100%, 67%);
       }
     </style>
   </head>
@@ -46,7 +47,7 @@
       </div>
 
       <div class="card-text">
-        <h1>Stay updated!</h1>
+        <h1 class="h1-card">Stay updated!</h1>
 
         <div class="description">
           Join 60,000+ product managers receiving monthly updates on:
@@ -100,13 +101,20 @@
 
     <div class="success-message">
       <div class="success-description">
-        <div class="image-success">
-          <img src="assets/images/icon-success.svg" alt="" />
+        <div class="image-success-container">
+          <img
+            class="image-success"
+            src="assets/images/icon-success.svg"
+            alt="image"
+          />
         </div>
 
-        <h1>Thanks for subscribing!</h1>
-        A confirmation email has been sent to <span id="user-email"></span>.
-        Please open it and click the button inside to confirm your subscription.
+        <h1 class="h1-success">Thanks for subscribing!</h1>
+        <div class="success-text">
+          A confirmation email has been sent to <span id="user-email"></span>.
+          Please open it and click the button inside to confirm your
+          subscription.
+        </div>
       </div>
 
       <button class="dismiss">Dismiss message</button>
