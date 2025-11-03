@@ -129,3 +129,13 @@ h1 {
 #user-email {
   font-weight: 800;
 }
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  color: hsl(234, 29%, 20%);
+}
+
+.attribution a {
+  color: hsl(4, 100%, 67%);
+}

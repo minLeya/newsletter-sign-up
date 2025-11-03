@@ -47,13 +47,10 @@
     margin-bottom: 20px;
   }
 
-  .button-submit:hover, .dismiss:hover {
+  .button-submit:hover,
+  .dismiss:hover {
     border-color: hsl(4, 100%, 67%);
-    background: linear-gradient(
-      90deg,
-      hsl(4, 100%, 67%),
-      hsl(20, 100%, 60%)
-    );
+    background: linear-gradient(90deg, hsl(4, 100%, 67%), hsl(20, 100%, 60%));
   }
 
   .success-message {
@@ -71,12 +68,17 @@
     padding: 40px;
   }
 
-  .image-success, .image-success-container {
+  .image-success,
+  .image-success-container {
     height: 45px;
     margin: 0;
   }
 
   .success-description {
     margin: 0px;
+  }
+  
+  .attribution {
+    color: white;
   }
 }
